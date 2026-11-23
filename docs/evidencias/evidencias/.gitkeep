@@ -1,0 +1,9 @@
+docs/
+ ├── Nexus-manual-tecnico.pdf
+ ├── analisis-tecnico.md
+ ├── arquitectura-actual.md
+ ├── arquitectura-propuesta.md
+ ├── diseño-del-juego.md
+ ├── modelo-de-datos-propuesto
+ └── evidencias/
+               └── [bocetos y diagramas]
